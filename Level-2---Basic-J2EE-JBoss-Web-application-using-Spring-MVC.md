@@ -9,10 +9,15 @@
 * What is Spring?
 * What are benefits of using spring?
 * What are Spring Beans?
+    * What is Spring Bean-LifeCycle?
+* What are Spring Annotations?
+    * Different type of annotations?
 * What is dependency injection?
 * What is dependency injection in Spring?
 * What is autowiring?
     * Different types of Autowiring?
+* What is Spring MVC framework?
+* What is Controller in Spring MVC framework?
 
 ======
 ### MVC:
