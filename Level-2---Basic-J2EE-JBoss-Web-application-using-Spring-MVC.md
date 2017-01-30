@@ -10,11 +10,11 @@
 ======
 ### MVC:
 
-
+======
 ### Servlets and JSP
 
 
-
+======
 ### Serializable:
 * What does serialize mean?
 * When do we need to use serialize:
