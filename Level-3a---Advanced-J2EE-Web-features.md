@@ -6,4 +6,6 @@
 * What is marshalling / unmarshalling?
 
 
+* What is XML Schema Definition (XSD) and Document Type Definition (DTD)?
 
+* Difference between DOM parser and SAX parser?
