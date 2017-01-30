@@ -6,6 +6,6 @@
 * Exception Handling
 * File I/O Serialization
 * Multi-threading 
-* XML Parsing & Binding (JAXP , JAXB) 
+
 
 
