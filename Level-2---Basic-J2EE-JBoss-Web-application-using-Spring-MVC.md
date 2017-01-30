@@ -12,7 +12,7 @@
 * What is dependency injection?
 * What is dependency injection in Spring?
 * What is autowiring?
-+ Different types of Autowiring?
+    * Different types of Autowiring?
 
 ======
 ### MVC:
