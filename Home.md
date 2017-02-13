@@ -8,6 +8,6 @@ Project Eagle is the initiative to get the passionate software engineers to dive
 * Level 3b - Advanced HTML5, CSS3.0, Javascript, JQuery
 * Level 3c - Selenium Web Driver
 * Level 4a - Web service / API 
-* Leval 4b - Angular JS 2.0 & Reach JS 
+* Leval 4b - Angular JS 2.0 & React JS 
 * Level 4c - Cucumber 
  
