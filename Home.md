@@ -10,4 +10,8 @@ Project Eagle is the initiative to get the passionate software engineers to dive
 * Level 4a - Web service / API 
 * Leval 4b - Angular JS 2.0 & React JS 
 * Level 4c - Cucumber 
+* Level 5a  - Cloud Native App Development (JBoss EAP Container on OpenShift 2.0 Cloud) 
+* Level 5b  - Containerization (Docker, Kubernetes)
+* Level 5c  - Advanced CD/CI (Maven, Jenkins, XLR) 
+* Level 5d  - No SQL DB Deep Dive - Apache Cassandra 
  
