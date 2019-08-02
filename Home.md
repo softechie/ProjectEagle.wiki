@@ -17,7 +17,7 @@ Project Eagle is the initiative to get the passionate software engineers to dive
 * Level 5e  - .NET Cloud Native App Development (.NetCore Container on OpenShift 2.0 Cloud)  
 * Level 5f  - Node JS Cloud Native App Development (Node JS Container on OpenShift 2.0 Cloud) 
 * [Level 6   - AI / ML, NLP, Big Data Development (Python, Rasa, Clouderra)](https://github.com/softechie/ProjectEagle/wiki/Level-03a---Advanced-J2EE-Web-features)
-
+* Level 7  - Reactive App Development (Java 9 Rx, Kafka, Spring Flux) 
 # Software Pre-requisities:
 1. **JDK 8 v1.3.1:** http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 1. **Redhat JBOSS Developer Studio 10.0.0 with EAP 7.0:**  https://developers.redhat.com/products/eap/ [Mandatory if you are going to work on Spring MVC / JBoss Web applicaiton]
